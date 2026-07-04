@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iTask Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="app.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Task Manager</h1>
+        <p>Gerencie suas atividades com organização e feedbacks visuais</p>
+    </header>
+<main>
+    <section class="formulario-container">
+        <h2>Adicionar Nova Tarefa</h2>
+
+        <form id="form-tarefa">
+            <div class="campo">
+                <label for="titulo">Titulo da Tarefa</label>
+                <input
+                    type="text"
+                    id="titulo"
+                    placeholder="Ex: Estudar TypeScript"
+                    required
+                >
+            </div>
+
+            <div class="campo">
+                <label for="descricao">Descrição da Tarefa</label>
+                <textarea
+                    id="descricao"
+                    placeholder="Ex: Revisar classes, constructor e DOM"
+                ></textarea>
+            </div>
+
+            <button type="submit">Adicionar</button>
+        </form>
+    </section>
+
+    <section class="tarefas-container">
+        <h2>Minhas Tarefas</h2>
+
+        <div id="lista-tarefas"></div>
+    </section>
+    </main>
+
+</body>
+</html>
